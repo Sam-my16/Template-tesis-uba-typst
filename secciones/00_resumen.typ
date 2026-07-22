@@ -1,8 +1,6 @@
-#align(center)[
-  #block(width: 75%)[  // se ajusta el largo del párrafo
-    #set par(justify: true)
-    *Resumen* 
+#import "@preview/zero:0.6.1": num
+#let num = num.with(decimal-separator: ",")
 
-    Acá va el abstract del informe...
-  ]
-]
+= Resumen <nonum>
+
+== Palabras clave <nonum>

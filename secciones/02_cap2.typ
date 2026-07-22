@@ -1,0 +1,6 @@
+#import "@preview/zero:0.6.1": num
+#let num = num.with(decimal-separator: ",")
+
+= Desarrollo experimental 
+
+
