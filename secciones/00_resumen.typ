@@ -3,4 +3,8 @@
 
 = Resumen <nonum>
 
-== Palabras clave <nonum>
+Aca va el resumen
+
+*Palabras clave:* 
+
+#pagebreak()

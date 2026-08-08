@@ -1,0 +1,29 @@
+# template.mplstyle
+
+# Tamaño de la figura y resolución
+figure.figsize: 6.7, 4.2
+figure.dpi: 300
+
+# Fuentes (adaptadas al estándar de papers)
+font.family: STIXGeneral
+font.size: 16
+mathtext.fontset: cm
+axes.labelsize: 14
+axes.titlesize: 14
+xtick.labelsize: 10
+ytick.labelsize: 10
+legend.fontsize: 12
+
+# Estilo del gráfico
+axes.grid: True
+grid.alpha: 0.3
+grid.linestyle: --
+axes.linewidth: 0.8
+
+# Líneas del gráfico
+lines.linewidth: 1.2
+lines.markersize: 4
+
+# Guardado automático
+savefig.bbox: tight
+savefig.format: pdf

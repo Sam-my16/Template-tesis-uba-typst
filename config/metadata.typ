@@ -1,12 +1,16 @@
-#let titulo = "Titulo"
+#let titulo = "Título de la Tesis"
 #let autor = "Nombre Apellido"
-#let email = "correo@mail.com"
-#let carrera = "Licenciatura en "
+#let email = "correo@ejemplo.com"
+#let carrera = "Ciencias Físicas"
 #let universidad = "Universidad de Buenos Aires"
 #let facultad = "Facultad de Ciencias Exactas y Naturales"
-#let grupo = "Grupo 7"
-#let tipo_de_documento = "Laboratorio 7 – Dpto. de Física - FCEyN - Universidad de Buenos Aires"
-#let laboratorio = "Laboratorio de Propiedades Eléctricas y Magnéticas de Óxidos Multifuncionales 
-                     Departamento de Física de la Materia Condensada Centro Atómico Constituyentes, CNEA "
-#let director = "Dr. X"
-#let co_director = "Dra. Y" // Poné el nombre si tenés, o dejá 'none' si no aplica
+#let departamento = "Departamento de Física"
+#let fecha_defensa = "Mes Año"
+
+#let lugar_trabajo = "Lugar de Trabajo"
+#let director = "Dr. Director"
+#let co_director = "Dr. Codirector" // Dejar en "" si no hay
+#let colaborador = ""
+#let fecha_iniciacion = "DD/MM/AAAA"
+#let fecha_finalizacion = "DD/MM/AAAA"
+#let fecha_examen = "DD/MM/AAAA"

@@ -1,68 +1,24 @@
-# Plantilla Typst — Informes de Laboratorio (FCEN)
+# Plantilla de Tesis (Typst) para UBA - FCEN
 
-Plantilla en [Typst](https://typst.app) para informes de laboratorio de la Facultad de Ciencias Exactas y Naturales (UBA).
+Esta es una plantilla en [Typst](https://typst.app/) adaptada para las Tesis de Licenciatura de la **Facultad de Ciencias Exactas y Naturales** de la **Universidad de Buenos Aires (UBA)**.
 
-## Vista previa
+## Estructura
 
-> *(Agregá acá una captura del PDF generado)*
+- `main.typ`: Documento principal de la tesis. Define el orden de las secciones.
+- `config/metadata.typ`: Acá debes colocar todos los datos de tu tesis (título, autor, directores, fechas). Estos datos se usarán automáticamente para armar la carátula y la hoja de firmas.
+- `secciones/`: Contiene los distintos capítulos, la carátula, hoja de firmas, resúmenes, agradecimientos y bibliografía.
+- `template/`: Contiene el código Typst que formatea el documento (márgenes, tipografía, índices).
+- `imagenes/`: Carpeta para guardar figuras y el logo de la universidad.
 
+## Uso
 
+1. Instalar Typst de manera local o usarlo vía web.
+2. Modificar el archivo `config/metadata.typ` con tu información real.
+3. Editar los archivos dentro de la carpeta `secciones/` para redactar el contenido de tu tesis.
+4. Compilar usando el comando:
 
-## Requisitos
-
-- [Typst](https://typst.app) v0.14.2 o superior
-- Fuente **New Computer Modern** (incluida con Typst)
-
-
-## Estructura del proyecto
-
-```
-├── main.typ                  # Archivo principal (punto de entrada)
-├── template/
-│   └── fcen.typ              # Definición del estilo del informe
-├── config/
-│   └── metadata.typ          # Datos del informe (título, autores, etc.)
-└── secciones/
-    ├── caratula.typ
-    ├── 00_resumen.typ
-    ├── 01_introduccion.typ
-    ├── 02_desarrollo_experimental.typ
-    ├── 03_resultados.typ
-    ├── 04_conclusiones.typ
-    └── bibliografia.bib
-```
-
-## Cómo usar
-
-**1. Clonar el repositorio**
 ```bash
-git clone https://github.com/Sam-my16/typst-lab-template.git
-cd Informes-de-laboratorio-
+typst compile main.typ
 ```
 
-**2. Editar los metadatos**
-
-Abrí `config/metadata.typ` y completá los datos de tu informe:
-
-**3. Escribir el contenido**
-
-Editá los archivos dentro de `secciones/` según corresponda.
-
-**4. Definir el nombre del PDF**
-
-Escribí el nombre que querés para el archivo de salida en `nombre_archivo.txt`
-
-**5. Compilar**
-
-En PowerShell (Windows):
-```powershell
-.\compilar.ps1
-```
-
-Esto genera el PDF con el nombre definido en `nombre_archivo.txt`.
-
----
-
-## Licencia
-
-MIT © Sam-my16
+(o usar la extensión de Typst si estás en VSCode).
