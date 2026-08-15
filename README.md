@@ -1,6 +1,6 @@
 # Plantilla de Tesis (Typst) para UBA - FCEN
 
-Esta es una plantilla en [Typst](https://typst.app/) adaptada para las Tesis de Licenciatura de la **Facultad de Ciencias Exactas y Naturales** de la **Universidad de Buenos Aires (UBA)**.
+Esta es una adaptación en [Typst](https://typst.app/) de la plantilla sugerida para las Tesis de Licenciatura en Cs. Físicas (hasta donde sé) de la **Facultad de Ciencias Exactas y Naturales** de la **Universidad de Buenos Aires (UBA)**.
 
 ## Estructura
 
