@@ -1,24 +1,26 @@
-# Plantilla de Tesis (Typst) para UBA - FCEN
+# Thesis Template (Typst) for UBA - FCEN
 
-Esta es una adaptación en [Typst](https://typst.app/) de la plantilla sugerida para las Tesis de Licenciatura en Cs. Físicas (hasta donde sé) de la **Facultad de Ciencias Exactas y Naturales** de la **Universidad de Buenos Aires (UBA)**.
+[Español](README.es.md)
 
-## Estructura
+This is a [Typst](https://typst.app/) adaptation of the suggested template (as far as I know) for undergraduate theses (*Tesis de Licenciatura*) in Physics at the **Faculty of Exact and Natural Sciences** (FCEN) of the **University of Buenos Aires (UBA)**. The template itself is in Spanish.
 
-- `main.typ`: Documento principal de la tesis. Define el orden de las secciones.
-- `config/metadata.typ`: Acá debes colocar todos los datos de tu tesis (título, autor, directores, fechas). Estos datos se usarán automáticamente para armar la carátula y la hoja de firmas.
-- `secciones/`: Contiene los distintos capítulos, la carátula, hoja de firmas, resúmenes, agradecimientos y bibliografía.
-- `template/`: Contiene el código Typst que formatea el documento (márgenes, tipografía, índices).
-- `imagenes/`: Carpeta para guardar figuras y el logo de la universidad.
+## Structure
 
-## Uso
+- `main.typ`: Main document of the thesis. Sets the order of the sections.
+- `config/metadata.typ`: Put all your thesis details here (title, author, supervisors, dates). They are used automatically to build the cover and the signature page.
+- `secciones/`: Contains the chapters, cover, signature page, abstracts, acknowledgements and bibliography.
+- `template/`: Contains the Typst code that formats the document (margins, typography, tables of contents).
+- `imagenes/`: Folder for figures and the university logo.
 
-1. Instalar Typst de manera local o usarlo vía web.
-2. Modificar el archivo `config/metadata.typ` con tu información real.
-3. Editar los archivos dentro de la carpeta `secciones/` para redactar el contenido de tu tesis.
-4. Compilar usando el comando:
+## Usage
+
+1. Install Typst locally or use it on the web.
+2. Edit `config/metadata.typ` with your own details.
+3. Edit the files in `secciones/` to write your thesis.
+4. Compile with:
 
 ```bash
 typst compile main.typ
 ```
 
-(o usar la extensión de Typst si estás en VSCode).
+(or use the Typst extension if you work in VSCode).
